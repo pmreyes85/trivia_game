@@ -44,8 +44,9 @@ function Navbar({ team1Name, team2Name, team1Score, team2Score, onScoreChange })
       <div className="navbar-brand">Trivia Party</div>
 
       <div className="navbar-links">
-        <NavLink to="/" end className="nav-link">Categories</NavLink>
-        <NavLink to="/settings" className="nav-link">Settings</NavLink>
+        <NavLink to="/" end className="nav-link">Menu</NavLink>
+        <NavLink to="/trivia" end className="nav-link">Categories</NavLink>
+        <NavLink to="/trivia/settings" className="nav-link">Settings</NavLink>
       </div>
 
       <div className="navbar-score">

@@ -1,0 +1,150 @@
+.pb-page {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #05020f;
+}
+
+/* ---------- top bar ---------- */
+.pb-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: var(--nav-h);
+  padding: 0 2vw;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.pb-back {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.5em 1em;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.pb-back:hover { background: var(--surface-2); }
+
+.pb-controls {
+  display: flex;
+  align-items: center;
+  gap: 1.2vw;
+}
+
+.pb-team {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  padding: 0.3em 0.7em;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 2px solid var(--tc);
+}
+
+.pb-dot {
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  background: var(--tc);
+}
+
+.pb-team-name {
+  font-weight: 700;
+  max-width: 12ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pb-step-count {
+  min-width: 3ch;
+  text-align: center;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-team button,
+.pb-reset {
+  font: inherit;
+  font-weight: 700;
+  color: var(--text);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  min-width: 2em;
+  padding: 0.2em 0.7em;
+  cursor: pointer;
+}
+.pb-team button:hover:not(:disabled),
+.pb-reset:hover { background: rgba(255, 255, 255, 0.12); }
+.pb-team button:disabled { opacity: 0.35; cursor: default; }
+
+/* ---------- stage ---------- */
+.pb-stage {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+.pb-stage svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.pb-toast {
+  position: absolute;
+  left: 50%;
+  top: 3%;
+  transform: translateX(-50%);
+  padding: 0.5em 1.4em;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: clamp(1rem, 2.6vh, 1.6rem);
+  background: rgba(2, 6, 20, 0.8);
+  border: 2px solid var(--tc);
+  color: #fff;
+  animation: pb-toast-in 0.35s ease-out both;
+}
+@keyframes pb-toast-in {
+  from { opacity: 0; transform: translate(-50%, -30%); }
+}
+
+/* ---------- SVG animation ---------- */
+.pb-marker { transition: transform 0.6s cubic-bezier(0.45, 1.35, 0.5, 1); }
+.pb-bob { animation: pb-bob 2.4s ease-in-out infinite; }
+.pb-hop { animation: pb-hop 0.6s ease-out; }
+.pb-win .pb-bob { animation: pb-win 0.55s ease-in-out infinite; }
+@keyframes pb-bob { 50% { transform: translateY(-5px); } }
+@keyframes pb-hop { 40% { transform: translateY(-50px); } }
+@keyframes pb-win { 50% { transform: translateY(-16px) scale(1.1); } }
+
+.pb-twinkle { animation: pb-twinkle 3.2s ease-in-out infinite; }
+@keyframes pb-twinkle { 50% { opacity: 0.15; } }
+
+.pb-pulse { animation: pb-pulse 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes pb-pulse { 50% { opacity: 0.35; transform: scale(1.25); } }
+
+.pb-spin { animation: pb-spin 14s linear infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes pb-spin { to { transform: rotate(360deg); } }
+
+.pb-flow { animation: pb-flow 1.6s linear infinite; }
+@keyframes pb-flow { to { stroke-dashoffset: -34; } }
+
+.pb-hint {
+  position: absolute;
+  left: 1.2vw;
+  bottom: 1.5vh;
+  padding: 0.35em 0.9em;
+  border-radius: 999px;
+  font-size: clamp(0.75rem, 1.7vh, 1rem);
+  font-weight: 600;
+  color: var(--text-dim);
+  background: rgba(2, 6, 20, 0.6);
+  border: 1px solid var(--border);
+}
+.pb-hint span { font-weight: 800; }

@@ -34,7 +34,7 @@ function CategoriesPage() {
                 key={question.id}
                 className={`board-card ${state}`}
                 style={{ '--c': category.color, gridColumn: col + 1, gridRow: row + 2 }}
-                onClick={() => navigate(`/category/${category.id}/question/${question.id}`)}
+                onClick={() => navigate(`/trivia/category/${category.id}/question/${question.id}`)}
                 aria-label={`${category.name}, ${getQuestionPoints(question)} points${
                   award === 1 ? ', won by team 1' : award === 2 ? ', won by team 2' : state ? ', answered' : ''
                 }`}

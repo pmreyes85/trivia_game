@@ -48,7 +48,7 @@ function QuestionPage({ teamNames, onScoreChange }) {
     if (!categoryQuestions.length) return;
     const clampedIndex = ((index % totalQuestions) + totalQuestions) % totalQuestions;
     const nextId = categoryQuestions[clampedIndex].id;
-    navigate(`/category/${categoryId}/question/${nextId}`);
+    navigate(`/trivia/category/${categoryId}/question/${nextId}`);
   };
 
   const handleNext = () => {
@@ -89,7 +89,7 @@ function QuestionPage({ teamNames, onScoreChange }) {
     return (
       <div className="question-page not-found">
         <h1 className="page-title">Question not found</h1>
-        <button className="pill-button" onClick={() => navigate('/')}>Back to Categories</button>
+        <button className="pill-button" onClick={() => navigate('/trivia')}>Back to Categories</button>
       </div>
     );
   }
@@ -103,7 +103,7 @@ function QuestionPage({ teamNames, onScoreChange }) {
       <div className="question-topbar">
         <button
           className="pill-button ghost"
-          onClick={() => navigate('/')}
+          onClick={() => navigate('/trivia')}
         >
           ← Board
         </button>
