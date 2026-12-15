@@ -52,6 +52,28 @@ npm run build
 
 The optimized files will be in the `build` folder, ready to deploy to any static hosting service.
 
+### Deploying to GitHub Pages
+
+```bash
+npm install
+npm run deploy
+```
+
+`npm run deploy` builds the app and pushes the `build` folder to the `gh-pages`
+branch. The first time, open the repository's **Settings → Pages** and set the
+source to **Deploy from a branch**, branch `gh-pages`, folder `/ (root)`.
+
+The site is served at https://pmreyes85.github.io/trivia_game:
+
+| Path | Page |
+|---|---|
+| `/trivia_game/` | Main menu |
+| `/trivia_game/trivia` | Trivia game |
+| `/trivia_game/board` | Board game |
+
+The build also copies `index.html` to `404.html` so that opening or refreshing
+`/trivia` or `/board` directly works on GitHub Pages.
+
 ## Usage
 
 ### Navigation Flow
