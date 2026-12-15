@@ -9,7 +9,7 @@ import './BoardGamePage.css';
 const TEAM_COLORS = { 1: '#ff2d3a', 2: '#2f7bff' }; // bright versions of --team-1 / --team-2
 const STEPS = 9; // start + 8
 const LAST = STEPS - 1;
-const PALETTE = ['#ffd35a', '#5ad1ff', '#b88cff', '#6dffb0', '#ff9a5a', '#ff6fa8', '#5aa0ff', '#ffe27a', '#8cff5a'];
+const PALETTE = ['#8f815c', '#52778a', '#6c6488', '#55806c', '#8a6755', '#855a6e', '#526686', '#8f8562', '#668255']; // muted so the astronauts stand out
 const WAVE = [0, 58, 0, -58];
 const BASE_Y = { 1: 300, 2: 660 };
 
@@ -146,7 +146,7 @@ const SUIT_DARK = { 1: '#9c1219', 2: '#1442b0' };
 function Astronaut({ team, color }) {
   const dark = SUIT_DARK[team];
   return (
-    <g transform="scale(1.05)">
+    <g transform="scale(1.3)">
       <ellipse cy="4" rx="22" ry="6" fill="#000" opacity=".45" />
       <rect x="-24" y="-46" width="11" height="26" rx="4" fill={dark} />
       <rect x="-12" y="-18" width="10" height="18" rx="4" fill={color} /><rect x="2" y="-18" width="10" height="18" rx="4" fill={color} />
