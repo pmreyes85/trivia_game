@@ -17,7 +17,7 @@ export const formatPoints = (points) => `${points} ${points === 1 ? 'pt' : 'pts'
 export const questions = {
   "1": [
     { id: 1, question: 'Which Mercado Family member has three first names?', answer: 'Sofia Antonia Maria' },
-    { id: 2, question: 'How many Mercado family members were born in September?', answer: '2: Paeng (Sep 11) and Brian (Sep 24)' },
+    { id: 2, question: 'How many Mercado family members were born in September?', answer: '5: Gel (Sep 1), Luigi (Sep 2), Alan (Sep 7), Paeng (Sep 11) and Brian (Sep 24)' },
     { id: 3, question: 'Which Mercado family members have diagnosed ADHD?', answer: 'Carlo, Bea R, Julian' },
     { id: 4, question: 'Which Mercado family member were Belle and Mulan in the Disney Xmas presentation?', answer: 'Poch and Chino' },
     { id: 5, question: 'Which Mercado family member was Rey in Palengke Star Wars video presentation?', answer: 'Bea Bravo' },
