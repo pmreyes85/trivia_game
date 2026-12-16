@@ -1,11 +1,11 @@
 // Static trivia categories and questions.
 // A category's icon is an emoji (`icon`) or a picture (`iconImage`).
 export const categories = [
-  { id: '1', name: 'Star Wars', color: '#ffc53d', icon: '🌌' },
+  { id: '1', name: 'Which Mercado Family Member', color: '#ffc53d', icon: '👪' },
   { id: '2', name: 'Christmas Movies & Songs', color: '#30a46c', icon: '🎄' },
   { id: '3', name: 'Filipino Christmas', color: '#8e4ec6', icon: '🇵🇭' },
   { id: '4', name: 'Pinoy Pop Culture', color: '#f76b15', icon: '🎤' },
-  { id: '5', name: 'Courtesy Point', color: '#12a594', iconImage: process.env.PUBLIC_URL + '/images/courtesy_point_logo.png' }
+  { id: '5', name: 'Mercado Family History', color: '#12a594', icon: '📜' }
 ];
 
 // Points a question is worth: its number (Q1 = 1 pt ... Q10 = 10 pts).
@@ -16,16 +16,16 @@ export const formatPoints = (points) => `${points} ${points === 1 ? 'pt' : 'pts'
 
 export const questions = {
   "1": [
-    { id: 1, question: 'What is the name of the small green Jedi Master who trained Luke Skywalker on Dagobah?', answer: 'Yoda', image: process.env.PUBLIC_URL + '/images/yoda.png' },
-    { id: 2, question: 'Who famously says "I am your father" to Luke Skywalker?', answer: 'Darth Vader', image: process.env.PUBLIC_URL + '/images/darth_vader.jpg' },
-    { id: 3, question: 'What is the name of Han Solo\'s ship?', answer: 'The Millennium Falcon', image: process.env.PUBLIC_URL + '/images/millenium_falcon.webp' },
-    { id: 4, question: 'What is the name of the small orange-and-white rolling droid who helps Rey in The Force Awakens?', answer: 'BB-8', image: process.env.PUBLIC_URL + '/images/bb8.webp' },
-    { id: 5, question: 'What is the name of the desert planet where Luke Skywalker grew up?', answer: 'Tatooine', image: process.env.PUBLIC_URL + '/images/tatooine.webp' },
-    { id: 6, question: 'What color is Mace Windu\'s lightsaber, which is unique among the Jedi?', answer: 'Purple' },
-    { id: 7, question: 'Which bounty hunter delivers Han Solo, frozen in carbonite, to Jabba the Hutt?', answer: 'Boba Fett' },
-    { id: 8, question: 'Which Rebel Alliance admiral famously shouts "It\'s a trap!" at the Battle of Endor?', answer: 'Admiral Ackbar' },
-    { id: 9, question: 'Who was Obi-Wan Kenobi\'s Jedi Master, killed by Darth Maul on Naboo?', answer: 'Qui-Gon Jinn' },
-    { id: 10, question: 'What is the name of the volcanic planet where Anakin and Obi-Wan fight in Revenge of the Sith?', answer: 'Mustafar' }
+    { id: 1, question: 'Which Mercado Family member has three first names?', answer: 'Sofia Antonia Maria' },
+    { id: 2, question: 'How many Mercado family members were born in September?', answer: '2: Paeng (Sep 11) and Brian (Sep 24)' },
+    { id: 3, question: 'Which Mercado family members have diagnosed ADHD?', answer: 'Carlo, Bea R, Julian' },
+    { id: 4, question: 'Which Mercado family member were Belle and Mulan in the Disney Xmas presentation?', answer: 'Poch and Chino' },
+    { id: 5, question: 'Which Mercado family member was Rey in Palengke Star Wars video presentation?', answer: 'Bea Bravo' },
+    { id: 6, question: 'Which Mercado family members are not twins but will be of same age?', answer: 'Erik and Brian' },
+    { id: 7, question: 'Which Mercado family member cried when she received a black Bratz doll for Xmas?', answer: 'Inna' },
+    { id: 8, question: 'Which Mercado family member was a storm trooper in Merry Merry Christmas video?', answer: 'Luigi' },
+    { id: 9, question: 'Which Mercado family member wore a shirt with fake dollars in the pocket for a xmas eve?', answer: 'Jack' },
+    { id: 10, question: 'Which Mercado family member was born on the exact same day and year as the singer who sang “last Christmas”?', answer: 'Ikit' }
   ],
 
   "2": [
@@ -42,16 +42,16 @@ export const questions = {
   ],
 
   "5": [
-    { id: 1, question: 'Sino ang nanalong \'Best in Costume (Male)\' noong 2025?', answer: 'Mike Once'},
-    { id: 2, question: 'Sinu sino sa Courtesy Point ang umuuwi sa Cavite?', answer: 'Dindo, Blue, Anna'},
-    { id: 3, question: 'Sino ang unang empleyado ng Courtesy Point maliban sa founder/president?', answer: 'Omar Olorosisimo' },
-    { id: 4, question: 'Sino sa Courtesy Point ang nagchampion sa Bahay Turo Pickleball Tournament?', answer: 'Alvin Ballesteros' },
-    { id: 5, question: 'Dati, ang pinakamaliit sa CPTI ay si Janine. Ngayon, sino na? Ano ang height nya?', answer: 'Anna (5\'0\")'},
-    { id: 6, question: 'Ano ang mga pangalan ng tatlong aso ng president?', answer: 'Franky, Lilou, at Hugo'},
-    { id: 7, question: 'Sino ang paboritong NBA player ni Claro?', answer: 'Lebron James' },
-    { id: 8, question: 'Taga saang probinsya ang nanalo ng \'Best in Costume 2025 (Female)\'?', answer: 'Capiz'},
-    { id: 9, question: 'Sinong anime character ang ka-birthday ni Erik?', answer: 'Naruto'},
-    { id: 10, question: 'Arlan', answer: 'Arlan' }
+    { id: 1, question: 'From what town and province was Lolo Tatay from?', answer: 'Mexico, Pampanga' },
+    { id: 2, question: 'What is the name of Lola Bangge’s father?', answer: 'Pedro Perez' },
+    { id: 3, question: 'What is the middle name of Lola Bangge?', answer: 'Manalo' },
+    { id: 4, question: 'What is the first and second names of the Mercado Family Viber group?', answer: 'Market Place, Palengke' },
+    { id: 5, question: 'Which country did the sisters go to in October 2018 for a reunion?', answer: 'Hawaii' },
+    { id: 6, question: 'What is the brand, the model and the color of Lolo Tatay’s car?', answer: 'Yellow Volkswagen Beetle' },
+    { id: 7, question: 'How old was Lola Bangge when she gave birth to Tita Teyet?', answer: '42 yo' },
+    { id: 8, question: 'Lolo Tatay was only a HS Graduate. Where did Lolo Tatay graduate in High School?', answer: 'Lacson College' },
+    { id: 9, question: 'Where did Lolo Tatay and Lola Bangge first meet?', answer: 'Clark Air Base' },
+    { id: 10, question: 'Lola Bangge has a Chinese blood. What is the surname of her Chinese grandmother?', answer: 'Guingcangco' }
   ],
 
   "3": [
