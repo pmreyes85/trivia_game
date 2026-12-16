@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/trivia_game/static/css/main.1dac7a14.css",
+    "main.css": "/trivia_game/static/css/main.449f0fdc.css",
     "main.js": "/trivia_game/static/js/main.e15cb898.js",
     "index.html": "/trivia_game/index.html",
-    "main.1dac7a14.css.map": "/trivia_game/static/css/main.1dac7a14.css.map",
+    "main.449f0fdc.css.map": "/trivia_game/static/css/main.449f0fdc.css.map",
     "main.e15cb898.js.map": "/trivia_game/static/js/main.e15cb898.js.map"
   },
   "entrypoints": [
-    "static/css/main.1dac7a14.css",
+    "static/css/main.449f0fdc.css",
     "static/js/main.e15cb898.js"
   ]
 }
