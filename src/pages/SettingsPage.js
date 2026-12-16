@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
   getTeamName,
   setTeamName,
@@ -118,6 +119,10 @@ function SettingsPage({ onDataChange }) {
           <p className="settings-hint">Clears scores, answered questions and who won each question. Settings are kept.</p>
         </section>
       </div>
+
+      <Link to="/trivia/answers" className="answer-key-link">
+        Open answer key (game master only)
+      </Link>
 
       <p className="settings-footer">Changes save automatically.</p>
     </div>

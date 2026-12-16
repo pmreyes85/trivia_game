@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import MenuPage from './pages/MenuPage';
 import TriviaApp from './TriviaApp';
 import BoardGamePage from './pages/BoardGamePage';
+import AnswerKeyPage from './pages/AnswerKeyPage';
 import './App.css';
 
 // The app is served under the "homepage" path (e.g. /trivia_game) locally and on
@@ -15,6 +16,7 @@ const ROUTER_BASENAME =
 // Each game has its own address, so people can go straight to one:
 //   /          main menu
 //   /trivia    trivia game (categories, questions, settings)
+//   /trivia/answers  answer key for the game master (no navbar)
 //   /board     board game (Planet Hopper)
 function App() {
   return (
@@ -22,6 +24,7 @@ function App() {
       <div className="app">
         <Routes>
           <Route path="/" element={<MenuPage />} />
+          <Route path="/trivia/answers" element={<AnswerKeyPage />} />
           <Route path="/trivia/*" element={<TriviaApp />} />
           <Route path="/board" element={<BoardGamePage />} />
           <Route path="*" element={<Navigate to="/" replace />} />

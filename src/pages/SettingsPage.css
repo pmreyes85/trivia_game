@@ -130,6 +130,20 @@
   color: #fff;
 }
 
+.answer-key-link {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: clamp(1rem, 2.2vh, 1.3rem);
+  padding: 0.6em 1.8em;
+  border: 1px solid var(--text-dim);
+  border-radius: 999px;
+}
+
+.answer-key-link:hover {
+  background: var(--surface-2);
+}
+
 .settings-footer {
   color: var(--text-dim);
   font-size: clamp(0.9rem, 1.8vh, 1.1rem);

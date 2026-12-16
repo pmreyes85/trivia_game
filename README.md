@@ -70,6 +70,7 @@ The site is served at https://pmreyes85.github.io/trivia_game:
 | `/trivia_game/` | Main menu |
 | `/trivia_game/trivia` | Trivia game |
 | `/trivia_game/board` | Board game |
+| `/trivia_game/trivia/answers` | Answer key for the game master (also linked from Settings) |
 
 The build also copies `index.html` to `404.html` so that opening or refreshing
 `/trivia` or `/board` directly works on GitHub Pages.

@@ -1,0 +1,198 @@
+/* The app locks page scrolling, so this page scrolls inside its own box */
+.answer-key {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ak-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0.8rem max(1rem, calc((100% - 900px) / 2));
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+}
+
+.ak-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.ak-title {
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+
+.ak-back {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 0.35em 0.9em;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+}
+
+/* One swipeable row, so it stays short on a phone */
+.ak-jump {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.7rem;
+  overflow-x: auto;
+}
+
+.ak-jump button {
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+  flex: none;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--c);
+  border-radius: 999px;
+  padding: 0.35em 0.9em;
+  cursor: pointer;
+}
+
+.ak-body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1rem 4rem;
+}
+
+.ak-category {
+  padding-top: 1.5rem;
+  scroll-margin-top: 7rem;
+}
+
+.ak-category h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid var(--c);
+}
+
+.ak-category ol {
+  list-style: none;
+}
+
+.ak-category li {
+  display: grid;
+  grid-template-columns: 2rem 1fr auto;
+  gap: 0.6rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.ak-number {
+  font-weight: 800;
+  color: var(--c);
+  font-size: 1.1rem;
+}
+
+.ak-question {
+  color: var(--text-dim);
+  font-size: 0.95rem;
+}
+
+.ak-answer {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-top: 0.2rem;
+}
+
+.ak-points {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.ak-question,
+.ak-answer {
+  overflow-wrap: anywhere;
+}
+
+/* "Back to top" is only needed where the header scrolls away */
+.ak-top {
+  display: none;
+}
+
+/* Use the visible height on phones, so the browser toolbar doesn't hide the end */
+@supports (height: 100dvh) {
+  .app:has(> .answer-key) {
+    height: 100dvh;
+  }
+}
+
+/* Phones, upright or sideways */
+@media (max-width: 600px), (max-height: 500px) {
+  .ak-header {
+    position: static;
+  }
+
+  /* Every category visible at once, no sideways swiping */
+  .ak-jump {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+
+  .ak-jump button {
+    flex: 1 1 auto;
+    justify-content: center;
+    min-height: 40px;
+  }
+
+  .ak-category {
+    scroll-margin-top: 0;
+  }
+
+  /* The category name stays on screen while reading its questions */
+  .ak-category h2 {
+    position: sticky;
+    top: 0;
+    padding: 0.6rem 0 0.4rem;
+    font-size: 1.05rem;
+    background: var(--bg);
+  }
+
+  /* Points move under the number, giving the text the full width */
+  .ak-category li {
+    grid-template-columns: 2.4rem 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .ak-category li > div {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .ak-points {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .ak-top {
+    display: block;
+    position: fixed;
+    right: 1rem;
+    bottom: 1rem;
+    width: 44px;
+    height: 44px;
+    font-size: 1.2rem;
+    color: var(--text);
+    background: var(--surface-2);
+    border: 1px solid var(--text-dim);
+    border-radius: 50%;
+    cursor: pointer;
+  }
+}
