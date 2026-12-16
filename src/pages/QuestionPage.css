@@ -348,12 +348,20 @@
   color: #fff;
 }
 
+/* Nobody is gray, like unanswered cards on the board: dark, then lit when chosen */
+.award-button.nobody {
+  border: 2px solid var(--text-dim);
+  background: rgba(154, 160, 179, 0.16);
+  color: var(--text-dim);
+  font-weight: 700;
+}
+
 .award-button.nobody:hover {
-  border-color: var(--text-dim);
+  filter: brightness(1.2);
 }
 
 .award-button.nobody.selected {
-  background: var(--surface-2);
-  border-color: var(--text-dim);
-  color: var(--text);
+  background: #c9cedb;
+  border-color: #c9cedb;
+  color: var(--accent-text);
 }
